@@ -47,7 +47,13 @@ RULE_TYPES = DOMAIN_MATCH_TYPES | {
     "USER-AGENT", "URL-REGEX", "AND", "GEOIP", "MATCH"
 }
 SOURCE_TYPES = RULE_TYPES - {"GEOIP", "MATCH"}
-SUKKA_IP_CANARY = ("DOMAIN", "7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe")
+SUKKA_CANARY_RE = re.compile(
+    r"^[t7]h[i1][s5]\.ru[l1][e3][s5][e3][t7]\.[i1][s5]\.m[a4]d[e3]\.by\.[s5]ukk[a4]w\.skk\.moe$"
+)
+SUKKA_LEGACY_CANARY_SOURCES = frozenset({
+    "rules/mihomo/cn-direct-domain.txt",
+    "rules/surge/cn-direct.set",
+})
 DNS_INTENTS = {"system", "domestic", "foreign", "jp", "none"}
 COMPACT_DNS_INTENTS = DNS_INTENTS | {"test"}
 ROUTE_ACTIONS = {"US", "DIRECT", "JP", "REJECT", "TEST"}
@@ -466,6 +472,18 @@ def _parse_domainset(data: bytes, spec: Mapping[str, Any]) -> list[Rule]:
     return result
 
 
+def is_sukka_canary(rule: Rule) -> bool:
+    """Match Sukka's leetspeak watermark domain (this.ruleset.is.made.by.sukkaw.skk.moe)."""
+    return rule.type == "DOMAIN" and not rule.flags and bool(SUKKA_CANARY_RE.fullmatch(rule.value))
+
+
+def _is_sukka_source_canary(rule: Rule) -> bool:
+    return (
+        (rule.source in SOURCE_SPECS or rule.source in SUKKA_LEGACY_CANARY_SOURCES)
+        and is_sukka_canary(rule)
+    )
+
+
 def parse_source(data: bytes, source_id: str) -> list[Rule]:
     """Parse one registered Sukka source and reject unknown source syntax."""
     try:
@@ -481,10 +499,10 @@ def parse_source(data: bytes, source_id: str) -> list[Rule]:
             unexpected = [
                 rule for rule in rules
                 if rule.type not in {"IP-CIDR", "IP-CIDR6", "IP-ASN"}
-                and (rule.type, rule.value) != SUKKA_IP_CANARY
+                and not is_sukka_canary(rule)
             ]
             if not ip_types or unexpected:
-                raise ProfileError(f"{source_id} contains a non-IP rule outside the fixed Sukka canary")
+                raise ProfileError(f"{source_id} contains a non-IP rule outside the Sukka canary")
     return rules
 
 
@@ -1234,7 +1252,7 @@ def _compile_compact(
                 fine = fine_by_id[fine_id]
                 rules = [
                     rule for rule in fine["rules"]
-                    if rule.platform == platform and (rule.type, rule.value) != SUKKA_IP_CANARY
+                    if rule.platform == platform and not _is_sukka_source_canary(rule)
                 ]
                 kept_rules, ip_rules = split_ip_rules(
                     rules, slot, stage_no_resolve=fine["no_resolve"],

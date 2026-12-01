@@ -161,16 +161,27 @@ class SourceParsingTests(unittest.TestCase):
                 b"AND,((PROTOCOL,UDP), (IP-CIDR,192.0.2.0/24))\n", "surge.reject_no_drop"
             )
 
-    def test_ip_sources_preserve_only_the_fixed_sukka_domain_canary(self) -> None:
-        canary = "7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
-        parsed = personal_profile.parse_source(
-            f"IP-CIDR,192.0.2.0/24,no-resolve\nDOMAIN,{canary}\n".encode(), "mihomo.ai_ip"
+    def test_ip_sources_preserve_only_sukka_domain_canaries(self) -> None:
+        canaries = (
+            "7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe",
+            "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
+            "this.ruleset.is.made.by.sukkaw.skk.moe",
         )
-        self.assertEqual([(rule.type, rule.value) for rule in parsed], [
-            ("IP-CIDR", "192.0.2.0/24"), ("DOMAIN", canary)
-        ])
-        with self.assertRaises(personal_profile.ProfileError):
-            personal_profile.parse_source(b"IP-CIDR,192.0.2.0/24\nDOMAIN,other.example\n", "mihomo.ai_ip")
+        for canary in canaries:
+            with self.subTest(canary=canary):
+                parsed = personal_profile.parse_source(
+                    f"IP-CIDR,192.0.2.0/24,no-resolve\nDOMAIN,{canary}\n".encode(), "mihomo.ai_ip"
+                )
+                self.assertEqual([(rule.type, rule.value) for rule in parsed], [
+                    ("IP-CIDR", "192.0.2.0/24"), ("DOMAIN", canary)
+                ])
+        for unexpected in (
+            b"IP-CIDR,192.0.2.0/24\nDOMAIN,other.example\n",
+            b"IP-CIDR,192.0.2.0/24\nDOMAIN,ruleset.skk.moe\n",
+            b"IP-CIDR,192.0.2.0/24\nDOMAIN-SUFFIX,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe\n",
+        ):
+            with self.subTest(unexpected=unexpected), self.assertRaises(personal_profile.ProfileError):
+                personal_profile.parse_source(unexpected, "mihomo.ai_ip")
         mixed = personal_profile.parse_source(
             b"DOMAIN,service.example\nIP-CIDR,192.0.2.0/24\n", "mihomo.apple_services"
         )
