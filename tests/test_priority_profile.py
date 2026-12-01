@@ -13,7 +13,10 @@ import personal_profile  # noqa: E402
 from test_personal_profile import compile_candidate, legacy_inputs, old_compact_group_id, profile_value, snapshots  # noqa: E402
 
 
-CANARY = b"7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
+CANARIES = (
+    b"7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe",
+    b"7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
+)
 EXPECTED_COMPACT_RENAMES = {
     "priority-lan-domain": "lan-direct",
     "priority-test-domain": "test",
@@ -203,7 +206,21 @@ class PriorityProfileTests(unittest.TestCase):
         )
 
     def test_early_direct_test_and_canary_handling_emit_only_compact_route_outputs(self) -> None:
-        candidate = compile_candidate()
+        snapshot = snapshots()
+        snapshot["mihomo.ai_ip"] = (
+            b"IP-CIDR,192.0.2.0/24,no-resolve\n"
+            b"DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe\n"
+        )
+        snapshot["surge.ai_ip"] = snapshot["mihomo.ai_ip"]
+        snapshot["mihomo.cdn_domains"] = (
+            b"7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe\n"
+            b"+.mihomo-cdn_domains.example\n"
+        )
+        snapshot["surge.cdn_domains"] = (
+            b"7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe\n"
+            b".surge-cdn_domains.example\n"
+        )
+        candidate = compile_candidate(snapshot)
         self.assertNotIn("groups", candidate.manifest)
 
         for platform in ("mihomo", "surge"):
@@ -220,7 +237,8 @@ class PriorityProfileTests(unittest.TestCase):
                 candidate.files[group["path"]]
                 for group in compact_groups(candidate, platform)
             )
-            self.assertNotIn(CANARY, compact_text)
+            for canary in CANARIES:
+                self.assertNotIn(canary, compact_text)
 
             emitted_personal = [
                 path for path in candidate.files
