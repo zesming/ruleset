@@ -1926,6 +1926,7 @@ DOMAIN,images2.vudu.com
 DOMAIN-SUFFIX,img-dpreview.com
 DOMAIN,img.adspower.net
 DOMAIN,img.badgesize.io
+DOMAIN,img.cf.47news.jp
 DOMAIN,img.connatix.com
 DOMAIN,img.highporn.net
 DOMAIN,img.informer.com
@@ -5140,6 +5141,7 @@ DOMAIN,dl.circleci.com
 DOMAIN,dl.l.google.com
 DOMAIN,dl.snipaste.com
 DOMAIN,dl.vanadium.app
+DOMAIN,download.cue.im
 DOMAIN,dw.uptodown.net
 DOMAIN-SUFFIX,dyn.riotcdn.net
 DOMAIN-SUFFIX,edge.kernel.org
@@ -5646,6 +5648,7 @@ DOMAIN,pkg.cloudflare.com
 DOMAIN,pkgs.tailscale.com
 DOMAIN,registry.npmjs.com
 DOMAIN,registry.npmjs.org
+DOMAIN,releases.astral.sh
 DOMAIN,repo.ialab.dsu.edu
 DOMAIN,repo.sleeping.town
 DOMAIN,repo2.shinjiru.com
