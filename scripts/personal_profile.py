@@ -50,6 +50,10 @@ SOURCE_TYPES = RULE_TYPES - {"GEOIP", "MATCH"}
 SUKKA_CANARY_RE = re.compile(
     r"^[t7]h[i1][s5]\.ru[l1][e3][s5][e3][t7]\.[i1][s5]\.m[a4]d[e3]\.by\.[s5]ukk[a4]w\.skk\.moe$"
 )
+SUKKA_LEGACY_CANARY_SOURCES = frozenset({
+    "rules/mihomo/cn-direct-domain.txt",
+    "rules/surge/cn-direct.set",
+})
 DNS_INTENTS = {"system", "domestic", "foreign", "jp", "none"}
 COMPACT_DNS_INTENTS = DNS_INTENTS | {"test"}
 ROUTE_ACTIONS = {"US", "DIRECT", "JP", "REJECT", "TEST"}
@@ -471,6 +475,13 @@ def _parse_domainset(data: bytes, spec: Mapping[str, Any]) -> list[Rule]:
 def is_sukka_canary(rule: Rule) -> bool:
     """Match Sukka's leetspeak watermark domain (this.ruleset.is.made.by.sukkaw.skk.moe)."""
     return rule.type == "DOMAIN" and not rule.flags and bool(SUKKA_CANARY_RE.fullmatch(rule.value))
+
+
+def _is_sukka_source_canary(rule: Rule) -> bool:
+    return (
+        (rule.source in SOURCE_SPECS or rule.source in SUKKA_LEGACY_CANARY_SOURCES)
+        and is_sukka_canary(rule)
+    )
 
 
 def parse_source(data: bytes, source_id: str) -> list[Rule]:
@@ -1241,7 +1252,7 @@ def _compile_compact(
                 fine = fine_by_id[fine_id]
                 rules = [
                     rule for rule in fine["rules"]
-                    if rule.platform == platform and not is_sukka_canary(rule)
+                    if rule.platform == platform and not _is_sukka_source_canary(rule)
                 ]
                 kept_rules, ip_rules = split_ip_rules(
                     rules, slot, stage_no_resolve=fine["no_resolve"],

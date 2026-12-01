@@ -206,20 +206,15 @@ class PriorityProfileTests(unittest.TestCase):
         )
 
     def test_early_direct_test_and_canary_handling_emit_only_compact_route_outputs(self) -> None:
+        new_canary = CANARIES[1]
         snapshot = snapshots()
-        snapshot["mihomo.ai_ip"] = (
-            b"IP-CIDR,192.0.2.0/24,no-resolve\n"
-            b"DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe\n"
-        )
-        snapshot["surge.ai_ip"] = snapshot["mihomo.ai_ip"]
-        snapshot["mihomo.cdn_domains"] = (
-            b"7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe\n"
-            b"+.mihomo-cdn_domains.example\n"
-        )
-        snapshot["surge.cdn_domains"] = (
-            b"7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe\n"
-            b".surge-cdn_domains.example\n"
-        )
+        for platform in ("mihomo", "surge"):
+            snapshot[f"{platform}.ai_ip"] = (
+                b"IP-CIDR,192.0.2.0/24,no-resolve\nDOMAIN," + new_canary + b"\n"
+            )
+            snapshot[f"{platform}.cdn_domains"] = (
+                new_canary + b"\n" + snapshot[f"{platform}.cdn_domains"]
+            )
         candidate = compile_candidate(snapshot)
         self.assertNotIn("groups", candidate.manifest)
 
@@ -251,6 +246,37 @@ class PriorityProfileTests(unittest.TestCase):
             ))
 
         self.assertEqual(len(personal_profile.LEGACY_INPUT_PATHS), 15)
+
+    def test_manual_jp_member_matching_sukka_canary_pattern_is_preserved_on_both_platforms(self) -> None:
+        manual_domain = "this.ruleset.is.made.by.sukkaw.skk.moe"
+        profile = profile_value()
+        profile["jp_members"] = [{
+            "type": "DOMAIN",
+            "value": manual_domain,
+            "source": "manual-test",
+            "reason": "explicit JP member must not be stripped by Sukka canary filtering",
+        }]
+        legacy = legacy_inputs()
+        legacy["rules/mihomo/cn-direct-domain.txt"] += CANARIES[1] + b"\n"
+        legacy["rules/surge/cn-direct.set"] += CANARIES[1] + b"\n"
+        candidate = personal_profile.compile(
+            snapshots(),
+            legacy,
+            profile,
+            root=ROOT,
+            mrs_converter=lambda text: b"MRS-fixture\n" + text,
+        )
+        expected_line = f"DOMAIN,{manual_domain}".encode()
+        for platform in ("mihomo", "surge"):
+            jp_group = slot_groups(candidate, platform, "jp")[0]
+            self.assertIn(expected_line, candidate.files[jp_group["path"]].splitlines())
+            non_jp_text = b"".join(
+                candidate.files[group["path"]]
+                for group in compact_groups(candidate, platform)
+                if group["slot"] != "jp"
+            )
+            for canary in CANARIES:
+                self.assertNotIn(canary, non_jp_text)
 
     def test_compatible_direct_and_us_sources_are_collected_by_slot(self) -> None:
         snapshot = snapshots()
