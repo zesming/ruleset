@@ -53,7 +53,7 @@
         {
           "action": "REJECT",
           "behavior": "domain-set",
-          "bytes": 4644881,
+          "bytes": 4687199,
           "capability": "domain",
           "dns": "foreign",
           "dns_behavior": "domain-set",
@@ -67,8 +67,8 @@
           "no_resolve": false,
           "path": "rules/personal/mihomo/route/reject.mrs",
           "reject_mode": "plain",
-          "rule_count": 508782,
-          "sha256": "6b36a9ea028a400e00e533b7d3efe7db34de879dc5042bd4a433a7b4c03608c1",
+          "rule_count": 509066,
+          "sha256": "66f205f3a200cb5f2f31accbba7b02ffc4a4f7e45f740683aa709c8c67cfbc3e",
           "slot": "reject",
           "stages": [
             "reject-domains",
@@ -81,7 +81,7 @@
         {
           "action": "REJECT",
           "behavior": "classical",
-          "bytes": 7188,
+          "bytes": 7374,
           "capability": "classical",
           "dns": "foreign",
           "dns_behavior": "classical",
@@ -95,8 +95,8 @@
           "no_resolve": false,
           "path": "rules/personal/mihomo/route/reject-rules.list",
           "reject_mode": "plain",
-          "rule_count": 222,
-          "sha256": "ddc3d17fa29fdd3020f0867419473f0340fa2200858660ae2784b13dffac83a8",
+          "rule_count": 229,
+          "sha256": "e48a6736b7b70d2e1d92080b515df84dc581a196644fb0ab9e45f149149c7aab",
           "slot": "reject",
           "stages": [
             "reject-rules",
@@ -237,7 +237,7 @@
         {
           "action": "US",
           "behavior": "domain-set",
-          "bytes": 60640,
+          "bytes": 61552,
           "capability": "domain",
           "dns": "none",
           "dns_behavior": "domain-set",
@@ -251,8 +251,8 @@
           "no_resolve": false,
           "path": "rules/personal/mihomo/route/us-late-proxy.mrs",
           "reject_mode": null,
-          "rule_count": 6674,
-          "sha256": "d038c4c1311308944da2d7eaf7bdb2a9aefd8dc045a0024a3c285c4764e90740",
+          "rule_count": 6675,
+          "sha256": "edddd214aa093d3f5e0cd088a80d23b4253d0e39f22c96b3bebd35bc071ef29b",
           "slot": "us-late",
           "stages": [
             "cdn",
@@ -310,7 +310,7 @@
         {
           "action": "REJECT",
           "behavior": "classical",
-          "bytes": 19961,
+          "bytes": 20040,
           "capability": "classical",
           "dns": "none",
           "dns_behavior": "classical",
@@ -324,8 +324,8 @@
           "no_resolve": false,
           "path": "rules/personal/mihomo/route/reject-ip.list",
           "reject_mode": "plain",
-          "rule_count": 778,
-          "sha256": "f5843d96c99aae14e30a4551d483d1751dd38041663bb22e81a21edc30e34d7d",
+          "rule_count": 781,
+          "sha256": "f4dd36646f05d4cba45536819a016cc9a86431eb49ffd6bd734d7a0b1692e4fb",
           "slot": "reject-ip",
           "stages": [
             "reject-ip"
@@ -356,7 +356,7 @@
         {
           "action": "US",
           "behavior": "classical",
-          "bytes": 22104,
+          "bytes": 30915,
           "capability": "classical",
           "dns": "none",
           "dns_behavior": "classical",
@@ -370,8 +370,8 @@
           "no_resolve": false,
           "path": "rules/personal/mihomo/route/us-proxy-ip.list",
           "reject_mode": null,
-          "rule_count": 618,
-          "sha256": "612a9271f052bd5e6607c38f1cfb74b316bf5dbd5f9bef521929b1cd7b36a29c",
+          "rule_count": 863,
+          "sha256": "e6099ed3f1b53d536c21ba22a61439d9f942d393b23a571fccd2ba933f7103e8",
           "slot": "us-ip",
           "stages": [
             "ai-ip",
@@ -504,7 +504,7 @@
         {
           "action": "REJECT",
           "behavior": "classical",
-          "bytes": 5327257,
+          "bytes": 5252095,
           "capability": "classical",
           "dns": "foreign",
           "dns_behavior": "classical",
@@ -518,8 +518,8 @@
           "no_resolve": false,
           "path": "rules/personal/surge/route/reject.list",
           "reject_mode": "plain",
-          "rule_count": 149807,
-          "sha256": "417afdbc3a3af8a9d750d6402d4995b216a3bc8a753cd88a068b1c8fd5fa5222",
+          "rule_count": 148061,
+          "sha256": "13db01f27fd670b236b9617896568cc0a0a9bc9ef29576cee663fb51fcd20578",
           "slot": "reject",
           "stages": [
             "reject-domains",
@@ -529,7 +529,7 @@
         {
           "action": "REJECT",
           "behavior": "domain-set",
-          "bytes": 7129172,
+          "bytes": 7170732,
           "capability": "domain",
           "dns": "foreign",
           "dns_behavior": "domain-set",
@@ -543,8 +543,8 @@
           "no_resolve": false,
           "path": "rules/personal/surge/route/reject-extra.set",
           "reject_mode": "plain",
-          "rule_count": 359143,
-          "sha256": "0a1753e8267f9a1a7de7ff871e9114aa21fa3dfa48ad58abf4d027bfb6cc7c01",
+          "rule_count": 361180,
+          "sha256": "2e68d505d9be4be91a6fc45eb5307749879b060509adbe55839bfa55a580af65",
           "slot": "reject",
           "stages": [
             "reject-extra"
@@ -730,7 +730,7 @@
         {
           "action": "US",
           "behavior": "classical",
-          "bytes": 195290,
+          "bytes": 195313,
           "capability": "classical",
           "dns": "none",
           "dns_behavior": "classical",
@@ -744,8 +744,8 @@
           "no_resolve": false,
           "path": "rules/personal/surge/route/us-late-proxy.list",
           "reject_mode": null,
-          "rule_count": 6755,
-          "sha256": "b8fd60377653107751f4105001db0e1dc51a034cdcc45d889b0beff56837a1b0",
+          "rule_count": 6756,
+          "sha256": "a5b374faa27cd258a605761d7c5b02af4d12091f898ff7d2fef95a32e98f7f6c",
           "slot": "us-late",
           "stages": [
             "cdn",
@@ -779,7 +779,7 @@
         {
           "action": "REJECT",
           "behavior": "classical",
-          "bytes": 19961,
+          "bytes": 20040,
           "capability": "classical",
           "dns": "none",
           "dns_behavior": "classical",
@@ -793,8 +793,8 @@
           "no_resolve": false,
           "path": "rules/personal/surge/route/reject-ip.list",
           "reject_mode": "plain",
-          "rule_count": 778,
-          "sha256": "f5843d96c99aae14e30a4551d483d1751dd38041663bb22e81a21edc30e34d7d",
+          "rule_count": 781,
+          "sha256": "f4dd36646f05d4cba45536819a016cc9a86431eb49ffd6bd734d7a0b1692e4fb",
           "slot": "reject-ip",
           "stages": [
             "reject-ip"
@@ -825,7 +825,7 @@
         {
           "action": "US",
           "behavior": "classical",
-          "bytes": 22104,
+          "bytes": 30915,
           "capability": "classical",
           "dns": "none",
           "dns_behavior": "classical",
@@ -839,8 +839,8 @@
           "no_resolve": false,
           "path": "rules/personal/surge/route/us-proxy-ip.list",
           "reject_mode": null,
-          "rule_count": 618,
-          "sha256": "612a9271f052bd5e6607c38f1cfb74b316bf5dbd5f9bef521929b1cd7b36a29c",
+          "rule_count": 863,
+          "sha256": "e6099ed3f1b53d536c21ba22a61439d9f942d393b23a571fccd2ba933f7103e8",
           "slot": "us-ip",
           "stages": [
             "ai-ip",
@@ -984,7 +984,7 @@
           "id": "reject",
           "no_resolve": false,
           "reject_mode": "plain",
-          "rule_count": 508782,
+          "rule_count": 509066,
           "slot": "reject",
           "stages": [
             "reject-domains",
@@ -1010,7 +1010,7 @@
           "id": "reject-rules",
           "no_resolve": false,
           "reject_mode": "plain",
-          "rule_count": 222,
+          "rule_count": 229,
           "slot": "reject",
           "stages": [
             "reject-rules",
@@ -1154,7 +1154,7 @@
           "id": "us-late-proxy",
           "no_resolve": false,
           "reject_mode": null,
-          "rule_count": 6674,
+          "rule_count": 6675,
           "slot": "us-late",
           "stages": [
             "cdn",
@@ -1221,7 +1221,7 @@
           "id": "reject-ip",
           "no_resolve": false,
           "reject_mode": "plain",
-          "rule_count": 778,
+          "rule_count": 781,
           "slot": "reject-ip",
           "stages": [
             "reject-ip"
@@ -1263,7 +1263,7 @@
           "id": "us-proxy-ip",
           "no_resolve": false,
           "reject_mode": null,
-          "rule_count": 618,
+          "rule_count": 863,
           "slot": "us-ip",
           "stages": [
             "ai-ip",
@@ -1455,7 +1455,7 @@
           "id": "reject",
           "no_resolve": false,
           "reject_mode": "plain",
-          "rule_count": 149807,
+          "rule_count": 148061,
           "slot": "reject",
           "stages": [
             "reject-domains",
@@ -1478,7 +1478,7 @@
           "id": "reject-extra",
           "no_resolve": false,
           "reject_mode": "plain",
-          "rule_count": 359143,
+          "rule_count": 361180,
           "slot": "reject",
           "stages": [
             "reject-extra"
@@ -1663,7 +1663,7 @@
           "id": "us-late-proxy",
           "no_resolve": false,
           "reject_mode": null,
-          "rule_count": 6755,
+          "rule_count": 6756,
           "slot": "us-late",
           "stages": [
             "cdn",
@@ -1708,7 +1708,7 @@
           "id": "reject-ip",
           "no_resolve": false,
           "reject_mode": "plain",
-          "rule_count": 778,
+          "rule_count": 781,
           "slot": "reject-ip",
           "stages": [
             "reject-ip"
@@ -1750,7 +1750,7 @@
           "id": "us-proxy-ip",
           "no_resolve": false,
           "reject_mode": null,
-          "rule_count": 618,
+          "rule_count": 863,
           "slot": "us-ip",
           "stages": [
             "ai-ip",
@@ -1984,16 +1984,16 @@
       "sha256": "8f9b7917bfc366460809c04d9fa40487901b301592896155b6ceed476d3c1345"
     },
     "rules/personal/mihomo/route/reject-ip.list": {
-      "bytes": 19961,
-      "sha256": "f5843d96c99aae14e30a4551d483d1751dd38041663bb22e81a21edc30e34d7d"
+      "bytes": 20040,
+      "sha256": "f4dd36646f05d4cba45536819a016cc9a86431eb49ffd6bd734d7a0b1692e4fb"
     },
     "rules/personal/mihomo/route/reject-rules.list": {
-      "bytes": 7188,
-      "sha256": "ddc3d17fa29fdd3020f0867419473f0340fa2200858660ae2784b13dffac83a8"
+      "bytes": 7374,
+      "sha256": "e48a6736b7b70d2e1d92080b515df84dc581a196644fb0ab9e45f149149c7aab"
     },
     "rules/personal/mihomo/route/reject.mrs": {
-      "bytes": 4644881,
-      "sha256": "6b36a9ea028a400e00e533b7d3efe7db34de879dc5042bd4a433a7b4c03608c1"
+      "bytes": 4687199,
+      "sha256": "66f205f3a200cb5f2f31accbba7b02ffc4a4f7e45f740683aa709c8c67cfbc3e"
     },
     "rules/personal/mihomo/route/test.mrs": {
       "bytes": 15941,
@@ -2004,16 +2004,16 @@
       "sha256": "7ea13542d0d0a2a487c7b7de37efbda9a13a00096bdd8c662f8bf8fce54cbb54"
     },
     "rules/personal/mihomo/route/us-late-proxy.mrs": {
-      "bytes": 60640,
-      "sha256": "d038c4c1311308944da2d7eaf7bdb2a9aefd8dc045a0024a3c285c4764e90740"
+      "bytes": 61552,
+      "sha256": "edddd214aa093d3f5e0cd088a80d23b4253d0e39f22c96b3bebd35bc071ef29b"
     },
     "rules/personal/mihomo/route/us-proxy-ip-late.list": {
       "bytes": 77,
       "sha256": "e4e5d4bf9fdf5f0c931403c34abab29ecb39bc4c35085cd27cb49ac2d27527b5"
     },
     "rules/personal/mihomo/route/us-proxy-ip.list": {
-      "bytes": 22104,
-      "sha256": "612a9271f052bd5e6607c38f1cfb74b316bf5dbd5f9bef521929b1cd7b36a29c"
+      "bytes": 30915,
+      "sha256": "e6099ed3f1b53d536c21ba22a61439d9f942d393b23a571fccd2ba933f7103e8"
     },
     "rules/personal/mihomo/route/us-proxy.list": {
       "bytes": 7705,
@@ -2056,28 +2056,28 @@
       "sha256": "6c872a86b962a11efd0c8071bb5111fd73dff5b1c0d86129f9f08e4ad7eac806"
     },
     "rules/personal/surge/route/reject-extra.set": {
-      "bytes": 7129172,
-      "sha256": "0a1753e8267f9a1a7de7ff871e9114aa21fa3dfa48ad58abf4d027bfb6cc7c01"
+      "bytes": 7170732,
+      "sha256": "2e68d505d9be4be91a6fc45eb5307749879b060509adbe55839bfa55a580af65"
     },
     "rules/personal/surge/route/reject-ip.list": {
-      "bytes": 19961,
-      "sha256": "f5843d96c99aae14e30a4551d483d1751dd38041663bb22e81a21edc30e34d7d"
+      "bytes": 20040,
+      "sha256": "f4dd36646f05d4cba45536819a016cc9a86431eb49ffd6bd734d7a0b1692e4fb"
     },
     "rules/personal/surge/route/reject-no-drop.list": {
       "bytes": 1585,
       "sha256": "85842a94f575f7993f3f598689f51cdbecd8a493d7e9b5d1720a5506cd3e06d4"
     },
     "rules/personal/surge/route/reject.list": {
-      "bytes": 5327257,
-      "sha256": "417afdbc3a3af8a9d750d6402d4995b216a3bc8a753cd88a068b1c8fd5fa5222"
+      "bytes": 5252095,
+      "sha256": "13db01f27fd670b236b9617896568cc0a0a9bc9ef29576cee663fb51fcd20578"
     },
     "rules/personal/surge/route/test.set": {
       "bytes": 28693,
       "sha256": "727aacaabd962196bbc8ecbbbcc37064552a0e7b40f646ca79ac8f0b3ac5e32f"
     },
     "rules/personal/surge/route/us-late-proxy.list": {
-      "bytes": 195290,
-      "sha256": "b8fd60377653107751f4105001db0e1dc51a034cdcc45d889b0beff56837a1b0"
+      "bytes": 195313,
+      "sha256": "a5b374faa27cd258a605761d7c5b02af4d12091f898ff7d2fef95a32e98f7f6c"
     },
     "rules/personal/surge/route/us-proxy-ext.list": {
       "bytes": 154,
@@ -2088,8 +2088,8 @@
       "sha256": "e4e5d4bf9fdf5f0c931403c34abab29ecb39bc4c35085cd27cb49ac2d27527b5"
     },
     "rules/personal/surge/route/us-proxy-ip.list": {
-      "bytes": 22104,
-      "sha256": "612a9271f052bd5e6607c38f1cfb74b316bf5dbd5f9bef521929b1cd7b36a29c"
+      "bytes": 30915,
+      "sha256": "e6099ed3f1b53d536c21ba22a61439d9f942d393b23a571fccd2ba933f7103e8"
     },
     "rules/personal/surge/route/us-proxy.list": {
       "bytes": 7669,
@@ -2105,11 +2105,11 @@
   "sources": {
     "mihomo.ai_ip": {
       "archive_path": "upstream/personal/mihomo/ai_ip.txt",
-      "bytes": 22156,
+      "bytes": 30967,
       "kind": "ip",
       "platform": "mihomo",
-      "rules": 600,
-      "sha256": "4db6fdf982fa6576cf7181903fcdf6f8740c497a90b16b85f2586cdba220ec4e",
+      "rules": 845,
+      "sha256": "cc7689f27a1e5ff9e899e47519b91be4b570c390808feb724c8ea5e92b026fa6",
       "url": "https://ruleset.skk.moe/Clash/ip/ai.txt"
     },
     "mihomo.apple_cdn": {
@@ -2204,11 +2204,11 @@
     },
     "mihomo.download_domains": {
       "archive_path": "upstream/personal/mihomo/download_domains.txt",
-      "bytes": 46254,
+      "bytes": 46270,
       "kind": "domainset",
       "platform": "mihomo",
-      "rules": 1971,
-      "sha256": "dde78ce4a7cfadca067025cb434a2d91ff632ed3196121039a94834449c26e3e",
+      "rules": 1972,
+      "sha256": "131ee0d13da06b14d256d7a959b561b2c14a14add29bdd45ba690f250bffb5c5",
       "url": "https://ruleset.skk.moe/Clash/domainset/download.txt"
     },
     "mihomo.download_ip": {
@@ -2276,20 +2276,20 @@
     },
     "mihomo.reject": {
       "archive_path": "upstream/personal/mihomo/reject.txt",
-      "bytes": 13524,
+      "bytes": 13710,
       "kind": "non_ip",
       "platform": "mihomo",
-      "rules": 368,
-      "sha256": "382a882c9e9ee4936e3b4bf550a1da3f798ca50ea456ef60890dbd70b9953d62",
+      "rules": 375,
+      "sha256": "311f9ddd227e92f4daf7416e7f1c55b6a2ce76b4a7f9d20f16815d9cfa1f2c35",
       "url": "https://ruleset.skk.moe/Clash/non_ip/reject.txt"
     },
     "mihomo.reject_domains": {
       "archive_path": "upstream/personal/mihomo/reject_domains.txt",
-      "bytes": 3531863,
+      "bytes": 3477551,
       "kind": "domainset",
       "platform": "mihomo",
-      "rules": 149577,
-      "sha256": "7738be004ef84d013b5edafdbff3cad12c17d55f52dbd5058e3288b704be6291",
+      "rules": 147824,
+      "sha256": "43d14d7fcbb1900bd23ed552d3a9c172491ce5c931eedbf135433134cfe65fd4",
       "url": "https://ruleset.skk.moe/Clash/domainset/reject.txt"
     },
     "mihomo.reject_drop": {
@@ -2303,20 +2303,20 @@
     },
     "mihomo.reject_extra": {
       "archive_path": "upstream/personal/mihomo/reject_extra.txt",
-      "bytes": 7490734,
+      "bytes": 7534331,
       "kind": "domainset",
       "platform": "mihomo",
-      "rules": 359144,
-      "sha256": "0e74ce38b18c3b6a5c5061db2fa769d1c051183a68749360459a18f5bf9e03f7",
+      "rules": 361181,
+      "sha256": "6f24a857456e5549f98f7aca9ac791af0110a9673b69f12c24716edbc5dcde87",
       "url": "https://ruleset.skk.moe/Clash/domainset/reject_extra.txt"
     },
     "mihomo.reject_ip": {
       "archive_path": "upstream/personal/mihomo/reject_ip.txt",
-      "bytes": 22266,
+      "bytes": 22345,
       "kind": "ip",
       "platform": "mihomo",
-      "rules": 779,
-      "sha256": "369b8b0b8a9fd0bcb8bb7779ecb79fc57a59283732ad03be92f8d542f27da3d2",
+      "rules": 782,
+      "sha256": "fa74e5726d8dbafd48dc1ba4d49f73a62535b5c2611ef527439d6e9460bbc40d",
       "url": "https://ruleset.skk.moe/Clash/ip/reject.txt"
     },
     "mihomo.reject_no_drop": {
@@ -2366,11 +2366,11 @@
     },
     "surge.ai_ip": {
       "archive_path": "upstream/personal/surge/ai_ip.conf",
-      "bytes": 22156,
+      "bytes": 30967,
       "kind": "ip",
       "platform": "surge",
-      "rules": 600,
-      "sha256": "4db6fdf982fa6576cf7181903fcdf6f8740c497a90b16b85f2586cdba220ec4e",
+      "rules": 845,
+      "sha256": "cc7689f27a1e5ff9e899e47519b91be4b570c390808feb724c8ea5e92b026fa6",
       "url": "https://ruleset.skk.moe/List/ip/ai.conf"
     },
     "surge.apple_cdn": {
@@ -2465,11 +2465,11 @@
     },
     "surge.download_domains": {
       "archive_path": "upstream/personal/surge/download_domains.conf",
-      "bytes": 45718,
+      "bytes": 45734,
       "kind": "domainset",
       "platform": "surge",
-      "rules": 1971,
-      "sha256": "ceb09c9b2ae9cc3faf83daf44f6d8bf7ca4833b31e0a28aa4167f777cb067110",
+      "rules": 1972,
+      "sha256": "ed66d3d951ab9294b0a29ebf6af7a0034d7362353b4acfd0ea870155c3e1dd14",
       "url": "https://ruleset.skk.moe/List/domainset/download.conf"
     },
     "surge.download_ip": {
@@ -2537,20 +2537,20 @@
     },
     "surge.reject": {
       "archive_path": "upstream/personal/surge/reject.conf",
-      "bytes": 13589,
+      "bytes": 13775,
       "kind": "non_ip",
       "platform": "surge",
-      "rules": 371,
-      "sha256": "3468ee4c9bd38e551c9e9f76af502ea55312d5001791f6ab5736658fad28ebb8",
+      "rules": 378,
+      "sha256": "8db07ba36be0826fdde4a829f5910b9a6381265e2dec0bfdadb35fc6fba0754e",
       "url": "https://ruleset.skk.moe/List/non_ip/reject.conf"
     },
     "surge.reject_domains": {
       "archive_path": "upstream/personal/surge/reject_domains.conf",
-      "bytes": 3383432,
+      "bytes": 3330873,
       "kind": "domainset",
       "platform": "surge",
-      "rules": 149577,
-      "sha256": "f4a2f90d14eff009bb9b6266a32dc40f0dafd085a3072c2ca63fc08045b9a22c",
+      "rules": 147824,
+      "sha256": "d1e9c752ca54edcfe8dd6e42101ddb77fd87c153964b7900fe54f50fbd83c3e0",
       "url": "https://ruleset.skk.moe/List/domainset/reject.conf"
     },
     "surge.reject_drop": {
@@ -2564,20 +2564,20 @@
     },
     "surge.reject_extra": {
       "archive_path": "upstream/personal/surge/reject_extra.conf",
-      "bytes": 7131605,
+      "bytes": 7173165,
       "kind": "domainset",
       "platform": "surge",
-      "rules": 359144,
-      "sha256": "c9b43676f59a123f2de179d6df9505944efff5737ac76fdcc1f3aad9c92eb674",
+      "rules": 361181,
+      "sha256": "9279f303274e392538e21499c4063b98beca2f8a84f10a63d0f5a9c451cf7ebd",
       "url": "https://ruleset.skk.moe/List/domainset/reject_extra.conf"
     },
     "surge.reject_ip": {
       "archive_path": "upstream/personal/surge/reject_ip.conf",
-      "bytes": 22266,
+      "bytes": 22345,
       "kind": "ip",
       "platform": "surge",
-      "rules": 779,
-      "sha256": "369b8b0b8a9fd0bcb8bb7779ecb79fc57a59283732ad03be92f8d542f27da3d2",
+      "rules": 782,
+      "sha256": "fa74e5726d8dbafd48dc1ba4d49f73a62535b5c2611ef527439d6e9460bbc40d",
       "url": "https://ruleset.skk.moe/List/ip/reject.conf"
     },
     "surge.reject_no_drop": {
@@ -2703,10 +2703,10 @@
       "id": "reject-domains",
       "no_resolve": false,
       "reject_mode": "plain",
-      "rule_count": 299154,
+      "rule_count": 295648,
       "rule_count_by_platform": {
-        "mihomo": 149577,
-        "surge": 149577
+        "mihomo": 147824,
+        "surge": 147824
       },
       "sources": [
         "mihomo.reject_domains",
@@ -2725,10 +2725,10 @@
       "id": "reject-extra",
       "no_resolve": false,
       "reject_mode": "plain",
-      "rule_count": 718288,
+      "rule_count": 722362,
       "rule_count_by_platform": {
-        "mihomo": 359144,
-        "surge": 359144
+        "mihomo": 361181,
+        "surge": 361181
       },
       "sources": [
         "mihomo.reject_extra",
@@ -2747,10 +2747,10 @@
       "id": "reject-rules",
       "no_resolve": false,
       "reject_mode": "plain",
-      "rule_count": 739,
+      "rule_count": 753,
       "rule_count_by_platform": {
-        "mihomo": 368,
-        "surge": 371
+        "mihomo": 375,
+        "surge": 378
       },
       "sources": [
         "mihomo.reject",
@@ -3165,10 +3165,10 @@
       "id": "download-domains",
       "no_resolve": false,
       "reject_mode": null,
-      "rule_count": 3942,
+      "rule_count": 3944,
       "rule_count_by_platform": {
-        "mihomo": 1971,
-        "surge": 1971
+        "mihomo": 1972,
+        "surge": 1972
       },
       "sources": [
         "mihomo.download_domains",
@@ -3209,10 +3209,10 @@
       "id": "reject-ip",
       "no_resolve": false,
       "reject_mode": "plain",
-      "rule_count": 1558,
+      "rule_count": 1564,
       "rule_count_by_platform": {
-        "mihomo": 779,
-        "surge": 779
+        "mihomo": 782,
+        "surge": 782
       },
       "sources": [
         "mihomo.reject_ip",
@@ -3231,10 +3231,10 @@
       "id": "ai-ip",
       "no_resolve": false,
       "reject_mode": null,
-      "rule_count": 1200,
+      "rule_count": 1690,
       "rule_count_by_platform": {
-        "mihomo": 600,
-        "surge": 600
+        "mihomo": 845,
+        "surge": 845
       },
       "sources": [
         "mihomo.ai_ip",
