@@ -10,7 +10,7 @@
         "acl_china_domain": {
           "branch": "master",
           "commit": "c3df0d4673d8adf41aa911174332814b9dc73464",
-          "fetched_at": "2026-12-08T09:14:23Z",
+          "fetched_at": "2026-12-09T08:51:24Z",
           "path": "Clash/ChinaDomain.list",
           "repository": "ACL4SSR/ACL4SSR",
           "sha256": "92f90e75ffc64dd2996552593a66e0d46a841ee0ff50c0efecbfc9d7cd6e2ed4",
@@ -19,7 +19,7 @@
         "china_max": {
           "branch": "master",
           "commit": "0b6897dc17e0c513d25449c935a9694818e32f0c",
-          "fetched_at": "2026-12-08T09:14:23Z",
+          "fetched_at": "2026-12-09T08:51:24Z",
           "path": "rule/Clash/ChinaMax/ChinaMax_Domain.txt",
           "repository": "blackmatrix7/ios_rule_script",
           "sha256": "14aa8915ad636bc378f23adb0490e1b9f6dbff9196bb8404e9376b2e10343774",
@@ -27,7 +27,7 @@
         },
         "sukka_direct_clash": {
           "artifact": "sukka_direct_clash",
-          "fetched_at": "2026-12-08T09:14:23Z",
+          "fetched_at": "2026-12-09T08:51:24Z",
           "header": {
             "content_hash": "SixGuJ_o1m7N0IusCLLsGFJIxqolxA4CNhdW0GPoD08",
             "declared_size": "219",
@@ -39,7 +39,7 @@
         },
         "sukka_direct_surge": {
           "artifact": "sukka_direct_surge",
-          "fetched_at": "2026-12-08T09:14:23Z",
+          "fetched_at": "2026-12-09T08:51:24Z",
           "header": {
             "content_hash": "k_VDhd7lzP38uH5wgC3z4_VE71RUvCu6sVENtqwDeYU",
             "declared_size": "224",
@@ -51,7 +51,7 @@
         },
         "sukka_domestic_clash": {
           "artifact": "sukka_domestic_clash",
-          "fetched_at": "2026-12-08T09:14:23Z",
+          "fetched_at": "2026-12-09T08:51:24Z",
           "header": {
             "content_hash": "uJBPoAfPchLW6wYOxrwcqZ3oMWOWBxqQHj5rbFqnUqs",
             "declared_size": "876",
@@ -63,7 +63,7 @@
         },
         "sukka_domestic_surge": {
           "artifact": "sukka_domestic_surge",
-          "fetched_at": "2026-12-08T09:14:23Z",
+          "fetched_at": "2026-12-09T08:51:24Z",
           "header": {
             "content_hash": "feGRvqvZ0-7pZqWIATsZBfEnK17qvzSWJxO6jLMruRw",
             "declared_size": "879",
@@ -80,7 +80,7 @@
       "acl_china_domain": {
         "branch": "master",
         "commit": "c3df0d4673d8adf41aa911174332814b9dc73464",
-        "fetched_at": "2026-12-08T09:14:23Z",
+        "fetched_at": "2026-12-09T08:51:24Z",
         "path": "Clash/ChinaDomain.list",
         "repository": "ACL4SSR/ACL4SSR",
         "sha256": "92f90e75ffc64dd2996552593a66e0d46a841ee0ff50c0efecbfc9d7cd6e2ed4",
@@ -89,7 +89,7 @@
       "china_max": {
         "branch": "master",
         "commit": "0b6897dc17e0c513d25449c935a9694818e32f0c",
-        "fetched_at": "2026-12-08T09:14:23Z",
+        "fetched_at": "2026-12-09T08:51:24Z",
         "path": "rule/Clash/ChinaMax/ChinaMax_Domain.txt",
         "repository": "blackmatrix7/ios_rule_script",
         "sha256": "14aa8915ad636bc378f23adb0490e1b9f6dbff9196bb8404e9376b2e10343774",
@@ -97,7 +97,7 @@
       },
       "sukka_direct_clash": {
         "artifact": "sukka_direct_clash",
-        "fetched_at": "2026-12-08T09:14:23Z",
+        "fetched_at": "2026-12-09T08:51:24Z",
         "header": {
           "content_hash": "SixGuJ_o1m7N0IusCLLsGFJIxqolxA4CNhdW0GPoD08",
           "declared_size": "219",
@@ -109,7 +109,7 @@
       },
       "sukka_direct_surge": {
         "artifact": "sukka_direct_surge",
-        "fetched_at": "2026-12-08T09:14:23Z",
+        "fetched_at": "2026-12-09T08:51:24Z",
         "header": {
           "content_hash": "k_VDhd7lzP38uH5wgC3z4_VE71RUvCu6sVENtqwDeYU",
           "declared_size": "224",
@@ -121,7 +121,7 @@
       },
       "sukka_domestic_clash": {
         "artifact": "sukka_domestic_clash",
-        "fetched_at": "2026-12-08T09:14:23Z",
+        "fetched_at": "2026-12-09T08:51:24Z",
         "header": {
           "content_hash": "uJBPoAfPchLW6wYOxrwcqZ3oMWOWBxqQHj5rbFqnUqs",
           "declared_size": "876",
@@ -133,7 +133,7 @@
       },
       "sukka_domestic_surge": {
         "artifact": "sukka_domestic_surge",
-        "fetched_at": "2026-12-08T09:14:23Z",
+        "fetched_at": "2026-12-09T08:51:24Z",
         "header": {
           "content_hash": "feGRvqvZ0-7pZqWIATsZBfEnK17qvzSWJxO6jLMruRw",
           "declared_size": "879",
@@ -194,40 +194,40 @@
   "sources": {
     "cn": {
       "branch": "meta",
-      "meta_sha": "e4d0179a71fda1ce9a19cecc8cfe238a476c061a",
+      "meta_sha": "8461da715c5570fd691cd5467cc3b19718ff2cae",
       "paths": [
         "geo/geosite/classical/category-ai-cn.list"
       ],
       "repository": "MetaCubeX/meta-rules-dat",
-      "sha256": "024421f55a193688d5043ae648bf421fac48ca5084461c3d05728148b713d3d9",
+      "sha256": "176e9fcfae97aba197585cf995951dedc633c0e5f6e9a8e4415df09a0ca2b062",
       "urls": [
-        "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/e4d0179a71fda1ce9a19cecc8cfe238a476c061a/geo/geosite/classical/category-ai-cn.list"
+        "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/8461da715c5570fd691cd5467cc3b19718ff2cae/geo/geosite/classical/category-ai-cn.list"
       ]
     },
     "global": {
       "branch": "meta",
-      "meta_sha": "e4d0179a71fda1ce9a19cecc8cfe238a476c061a",
+      "meta_sha": "8461da715c5570fd691cd5467cc3b19718ff2cae",
       "paths": [
         "geo/geosite/classical/category-ai-!cn.list"
       ],
       "repository": "MetaCubeX/meta-rules-dat",
-      "sha256": "ad6c5c327e9a0ae3a3033036da4a9d2c2b18108360f9a9f54264e738dd34fb8d",
+      "sha256": "7ec88150257b03b13020d4536a8429121a6111d0d0873c1c2b65e8472c71031d",
       "urls": [
-        "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/e4d0179a71fda1ce9a19cecc8cfe238a476c061a/geo/geosite/classical/category-ai-!cn.list"
+        "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/8461da715c5570fd691cd5467cc3b19718ff2cae/geo/geosite/classical/category-ai-!cn.list"
       ]
     },
     "network-test": {
       "branch": "meta",
-      "meta_sha": "e4d0179a71fda1ce9a19cecc8cfe238a476c061a",
+      "meta_sha": "8461da715c5570fd691cd5467cc3b19718ff2cae",
       "paths": [
         "geo/geosite/classical/category-ip-geo-detect.list",
         "geo/geosite/classical/category-speedtest.list"
       ],
       "repository": "MetaCubeX/meta-rules-dat",
-      "sha256": "0de186f7c46cafdc08df2c074634e247900cffc81c4f5d0bf6894b1dd364185e",
+      "sha256": "2487127c983eec8ad703c277a8cfb055ce4c942bd6e81d043d8fa53c39150194",
       "urls": [
-        "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/e4d0179a71fda1ce9a19cecc8cfe238a476c061a/geo/geosite/classical/category-ip-geo-detect.list",
-        "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/e4d0179a71fda1ce9a19cecc8cfe238a476c061a/geo/geosite/classical/category-speedtest.list"
+        "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/8461da715c5570fd691cd5467cc3b19718ff2cae/geo/geosite/classical/category-ip-geo-detect.list",
+        "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/8461da715c5570fd691cd5467cc3b19718ff2cae/geo/geosite/classical/category-speedtest.list"
       ]
     }
   }
