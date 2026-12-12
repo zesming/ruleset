@@ -5,11 +5,12 @@
     "anthropic.services",
     "chatgpt.com",
     "claude.ai",
-    "openai.com"
+    "openai.com",
+    "qwen.ai"
   ],
   "cn": [
     "kimi.com",
-    "qwen.ai"
+    "qianwen.com"
   ],
   "network-test": [
     "ipinfo.io",

@@ -645,7 +645,20 @@
       "url": "https://raw.githubusercontent.com/publicsuffix/list/6cd82aff889e3d64e5e03bc5c1f43da1934a960a/LICENSE"
     }
   },
-  "moves": [],
+  "moves": [
+    {
+      "reason": "Approve upstream v2fly/domain-list-community PR #4422 moving international Qwen domain qwen.ai from category-ai-cn to category-ai-!cn.",
+      "to": "global",
+      "type": "DOMAIN-SUFFIX",
+      "value": "qwen.ai"
+    },
+    {
+      "reason": "Approve upstream v2fly/domain-list-community PR #4422 moving international Qwen domain qwenlm.ai from category-ai-cn to category-ai-!cn.",
+      "to": "global",
+      "type": "DOMAIN-SUFFIX",
+      "value": "qwenlm.ai"
+    }
+  ],
   "publish_hold": {
     "enabled": false,
     "reason": "",
@@ -702,8 +715,12 @@
       "host": "api.anthropic.services"
     },
     {
-      "category": "cn",
+      "category": "global",
       "host": "qwen.ai"
+    },
+    {
+      "category": "cn",
+      "host": "qianwen.com"
     },
     {
       "category": "cn",
