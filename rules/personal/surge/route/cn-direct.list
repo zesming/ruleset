@@ -96,8 +96,6 @@ DOMAIN-SUFFIX,qianwen.aliyun.com
 DOMAIN-SUFFIX,qianwen.com
 DOMAIN-SUFFIX,qianwenai.com
 DOMAIN-SUFFIX,qoder.com
-DOMAIN-SUFFIX,qwen.ai
-DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,rwkv.cn
 DOMAIN-SUFFIX,rwkv.com
 DOMAIN-SUFFIX,safeskill.cn
@@ -406,7 +404,6 @@ DOMAIN-SUFFIX,vz.download.prss.microsoft.com
 DOMAIN-SUFFIX,lex.download.prss.microsoft.com
 DOMAIN-SUFFIX,mbs.download.prss.microsoft.com
 DOMAIN-SUFFIX,rsm.download.prss.microsoft.com
-DOMAIN-SUFFIX,msdn.download.prss.microsoft.com
 DOMAIN-SUFFIX,myvs.download.prss.microsoft.com
 DOMAIN-SUFFIX,volic.download.prss.microsoft.com
 DOMAIN-SUFFIX,lexuat.download.prss.microsoft.com
@@ -414,7 +411,6 @@ DOMAIN-SUFFIX,oemsoc.download.prss.microsoft.com
 DOMAIN-SUFFIX,vscode.download.prss.microsoft.com
 DOMAIN-SUFFIX,windbg.download.prss.microsoft.com
 DOMAIN-SUFFIX,download.visualstudio.microsoft.com
-DOMAIN-SUFFIX,surface.download.prss.microsoft.com
 DOMAIN-SUFFIX,cbdstest.download.prss.microsoft.com
 DOMAIN-SUFFIX,software.download.prss.microsoft.com
 DOMAIN-SUFFIX,surface.downloads.prss.microsoft.com
@@ -433,7 +429,6 @@ DOMAIN-SUFFIX,itacademyuat.download.prss.microsoft.com
 DOMAIN-SUFFIX,officemktuat.download.prss.microsoft.com
 DOMAIN-SUFFIX,azurestackhub.download.prss.microsoft.com
 DOMAIN-SUFFIX,dreamsparkuat.download.prss.microsoft.com
-DOMAIN-SUFFIX,collaborateppe.download.prss.microsoft.com
 DOMAIN-SUFFIX,mpnbenefitsrtl.download.prss.microsoft.com
 DOMAIN-SUFFIX,azuremigratetest.download.prss.microsoft.com
 DOMAIN-SUFFIX,azurestackhubuat.download.prss.microsoft.com
@@ -24772,6 +24767,7 @@ DOMAIN-SUFFIX,coli688.com
 DOMAIN-SUFFIX,colineapp.com
 DOMAIN-SUFFIX,colinker.com
 DOMAIN-SUFFIX,colipu.com
+DOMAIN-SUFFIX,collaborateppe.download.prss.microsoft.com
 DOMAIN-SUFFIX,collect-med.com
 DOMAIN-SUFFIX,college-ing.com
 DOMAIN-SUFFIX,collegeboard.org
@@ -66620,6 +66616,7 @@ DOMAIN-SUFFIX,mscodecloud.com
 DOMAIN-SUFFIX,msd-facing.com
 DOMAIN-SUFFIX,msddp.com
 DOMAIN-SUFFIX,msdkpass.com
+DOMAIN-SUFFIX,msdn.download.prss.microsoft.com
 DOMAIN-SUFFIX,msdnwogaosuni.com
 DOMAIN-SUFFIX,msdnxitong.com
 DOMAIN-SUFFIX,msdpmarathon.com
@@ -75903,6 +75900,8 @@ DOMAIN-SUFFIX,qweather.com
 DOMAIN-SUFFIX,qweather.net
 DOMAIN-SUFFIX,qweatherapi.com
 DOMAIN-SUFFIX,qwebapp.com
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,qwerdns.com
 DOMAIN-SUFFIX,qwerhost.com
 DOMAIN-SUFFIX,qwfync.com
@@ -84997,6 +84996,7 @@ DOMAIN-SUFFIX,suredeliverses.com
 DOMAIN-SUFFIX,surely.cool
 DOMAIN-SUFFIX,surerp.com
 DOMAIN-SUFFIX,surface-microsoftstore.com
+DOMAIN-SUFFIX,surface.download.prss.microsoft.com
 DOMAIN-SUFFIX,surfacetreatmentgroup.com
 DOMAIN-SUFFIX,surfcg.com
 DOMAIN-SUFFIX,surgerii.com
