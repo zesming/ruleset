@@ -10,6 +10,7 @@ DOMAIN-SUFFIX,trace.qq.com
 DOMAIN-SUFFIX,beacon.qq.com
 DOMAIN,api.segment.io
 DOMAIN-SUFFIX,geo2.adobe.com
+DOMAIN,aepxlg.adobe.com
 DOMAIN,data.bilibili.com
 DOMAIN-SUFFIX,easytomessage.com
 DOMAIN-SUFFIX,femetrics.qagr.io
