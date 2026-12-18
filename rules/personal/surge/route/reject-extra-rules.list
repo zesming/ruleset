@@ -10,5 +10,5 @@ DOMAIN,oth.str.mdt.qq.com
 USER-AGENT,SogouInput
 USER-AGENT,com.sogou.sogouinput.BaseKeyboard
 PROCESS-NAME,SogouInput
-PROCESS-NAME,SogouTaskManager
 PROCESS-NAME,SogouServices
+PROCESS-NAME,SogouTaskManager
