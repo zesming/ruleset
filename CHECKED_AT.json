@@ -1,7 +1,7 @@
 {
-  "candidate_id": "e8594678f0fdb657ee4be042e565c1b55ef32d2c6c85b376e449bc2965766c99",
-  "checked_at": "2026-12-20T03:01:39Z",
-  "live_release_id": "ed67aaad40a8659cad082e9166848857071f46208bccb28165bbe5e9422a44ba",
+  "candidate_id": "1acb6bac648487091180b1e7c6cd3e6730b82759f3b20ea48f645f6e00d5774f",
+  "checked_at": "2026-12-21T03:24:18Z",
+  "live_release_id": "9a0ee89894a8b8824bc619703d73e3b20b31e024deca801fc6d1d10ddae53989",
   "result": "released",
-  "source_sha": "13d3b149e3000c7cc9c63101414ffaf77469b8f9"
+  "source_sha": "35c897fd08a7e79cdc5b75a8a7a8057baa52284f"
 }
