@@ -11978,6 +11978,7 @@ DOMAIN-SUFFIX,all4seiya.net
 DOMAIN-SUFFIX,allapp.link
 DOMAIN-SUFFIX,allawnfs.com
 DOMAIN-SUFFIX,allawno.com
+DOMAIN-SUFFIX,allawnofs.com
 DOMAIN-SUFFIX,allawntech.com
 DOMAIN-SUFFIX,allbrightlaw.com
 DOMAIN-SUFFIX,allchips.com
@@ -12613,6 +12614,7 @@ DOMAIN-SUFFIX,aoch.com
 DOMAIN-SUFFIX,aochengcdn.com
 DOMAIN-SUFFIX,aocslb.com
 DOMAIN-SUFFIX,aocter.net
+DOMAIN-SUFFIX,aod.itunes.apple.com
 DOMAIN-SUFFIX,aodabo.tech
 DOMAIN-SUFFIX,aodaliyaqianzheng.com
 DOMAIN-SUFFIX,aodbw.com
@@ -24776,7 +24778,6 @@ DOMAIN-SUFFIX,coli688.com
 DOMAIN-SUFFIX,colineapp.com
 DOMAIN-SUFFIX,colinker.com
 DOMAIN-SUFFIX,colipu.com
-DOMAIN-SUFFIX,collaborateppe.download.prss.microsoft.com
 DOMAIN-SUFFIX,collect-med.com
 DOMAIN-SUFFIX,college-ing.com
 DOMAIN-SUFFIX,collegeboard.org
@@ -30233,7 +30234,9 @@ DOMAIN-SUFFIX,downjoy.com
 DOMAIN-SUFFIX,downke.com
 DOMAIN-SUFFIX,downkr.com
 DOMAIN-SUFFIX,downkuai.com
+DOMAIN-SUFFIX,download.prss.microsoft.com
 DOMAIN-SUFFIX,downloads.ltd
+DOMAIN-SUFFIX,downloads.prss.microsoft.com
 DOMAIN-SUFFIX,downok.com
 DOMAIN-SUFFIX,downos.com
 DOMAIN-SUFFIX,downpp.com
@@ -51417,6 +51420,7 @@ DOMAIN-SUFFIX,ios114.com
 DOMAIN-SUFFIX,ios222.com
 DOMAIN-SUFFIX,ios28.com
 DOMAIN-SUFFIX,ios98.com
+DOMAIN-SUFFIX,iosapps.itunes.apple.com
 DOMAIN-SUFFIX,iosask.com
 DOMAIN-SUFFIX,ioser.fun
 DOMAIN-SUFFIX,iosfengwo.com
@@ -66625,7 +66629,6 @@ DOMAIN-SUFFIX,mscodecloud.com
 DOMAIN-SUFFIX,msd-facing.com
 DOMAIN-SUFFIX,msddp.com
 DOMAIN-SUFFIX,msdkpass.com
-DOMAIN-SUFFIX,msdn.download.prss.microsoft.com
 DOMAIN-SUFFIX,msdnwogaosuni.com
 DOMAIN-SUFFIX,msdnxitong.com
 DOMAIN-SUFFIX,msdpmarathon.com
@@ -66911,6 +66914,7 @@ DOMAIN-SUFFIX,muzuhui.com
 DOMAIN-SUFFIX,mvashanghai.org
 DOMAIN-SUFFIX,mvhere.com
 DOMAIN-SUFFIX,mvmaster.com
+DOMAIN-SUFFIX,mvod.itunes.apple.com
 DOMAIN-SUFFIX,mvopri5ac153.com
 DOMAIN-SUFFIX,mvorgexv.com
 DOMAIN-SUFFIX,mvote.net
@@ -70328,6 +70332,7 @@ DOMAIN-SUFFIX,officeaid.com
 DOMAIN-SUFFIX,officeaid02.com
 DOMAIN-SUFFIX,officebai.com
 DOMAIN-SUFFIX,officebay.net
+DOMAIN-SUFFIX,officecdnmac.microsoft.com
 DOMAIN-SUFFIX,officectrl.com
 DOMAIN-SUFFIX,offices163.com
 DOMAIN-SUFFIX,officese.com
@@ -71035,6 +71040,7 @@ DOMAIN-SUFFIX,osvlabs.com
 DOMAIN-SUFFIX,osw3c.com
 DOMAIN-SUFFIX,oswhy.com
 DOMAIN-SUFFIX,osx.cx
+DOMAIN-SUFFIX,osxapps.itunes.apple.com
 DOMAIN-SUFFIX,osxxy.com
 DOMAIN-SUFFIX,osyunwei.com
 DOMAIN-SUFFIX,otakirispring.org
@@ -84430,6 +84436,7 @@ DOMAIN-SUFFIX,stray-soul.com
 DOMAIN-SUFFIX,streamax.com
 DOMAIN-SUFFIX,streamaxtech.com
 DOMAIN-SUFFIX,streamcomputing.com
+DOMAIN-SUFFIX,streamingaudio.itunes.apple.com
 DOMAIN-SUFFIX,streamlake.com
 DOMAIN-SUFFIX,streamlakeapi.com
 DOMAIN-SUFFIX,streammetal.com
@@ -85004,7 +85011,6 @@ DOMAIN-SUFFIX,suredeliverses.com
 DOMAIN-SUFFIX,surely.cool
 DOMAIN-SUFFIX,surerp.com
 DOMAIN-SUFFIX,surface-microsoftstore.com
-DOMAIN-SUFFIX,surface.download.prss.microsoft.com
 DOMAIN-SUFFIX,surfacetreatmentgroup.com
 DOMAIN-SUFFIX,surfcg.com
 DOMAIN-SUFFIX,surgerii.com

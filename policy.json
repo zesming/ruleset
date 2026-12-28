@@ -857,6 +857,20 @@
     },
     {
       "type": "DOMAIN-SUFFIX",
+      "value": "download.prss.microsoft.com",
+      "reason": "Reviewed Microsoft software-distribution suffix used by VS Code and Azure Stack Hub updates. Sampled download hosts resolve to China CDN endpoints. Accept this suffix for DIRECT routing while preserving earlier REJECT and explicit US selectors.",
+      "reference": "https://code.visualstudio.com/docs/enterprise/updates; https://learn.microsoft.com/en-us/azure-stack/operator/azure-stack-update-prepare-package?view=azs-2604; https://ruleset.skk.moe/List/non_ip/domestic.conf",
+      "review_date": "2026-12-28"
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "value": "downloads.prss.microsoft.com",
+      "reason": "Reviewed Microsoft-controlled download suffix with a Surface recovery-image example; the example is documented in Microsoft Q&A rather than a guarantee of every descendant use. The sampled Surface host resolves to China CDN endpoints. Accept only this suffix for DIRECT routing while preserving earlier REJECT and explicit US selectors.",
+      "reference": "https://support.microsoft.com/en-us/surface/drivers-firmware/creating-and-using-a-usb-recovery-drive-for-surface; https://learn.microsoft.com/en-us/answers/questions/2329091/cannot-download-the-surface-pro-8-recovery-image-f; https://ruleset.skk.moe/List/non_ip/domestic.conf",
+      "review_date": "2026-12-28"
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
       "value": "ifconfig.cc",
       "reason": "Root documents caller-IP HTTP/CLI access and explicitly advertises ip2region MCP at mcp.ifconfig.cc. Whole suffix also captures MCP geolocation tooling; MCP endpoint returned 406 to crawler, so no runtime protocol test performed. Keep the existing DIRECT behavior for the whole suffix because its mixed, API, database, or unresolved scope should not be routed through the Test selector. This does not assert that every host is an IP checker.",
       "reference": "https://ifconfig.cc; https://mcp.ifconfig.cc; .devflow/actions-network-test/audit-direct-suffix.json",
