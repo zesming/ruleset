@@ -13,6 +13,8 @@ DOMAIN,ipv6.whatismyip.akamai.com
 DOMAIN,whatismyip.akamai.com
 DOMAIN-SUFFIX,check-host.cn
 DOMAIN-SUFFIX,cz88.net
+DOMAIN-SUFFIX,download.prss.microsoft.com
+DOMAIN-SUFFIX,downloads.prss.microsoft.com
 DOMAIN-SUFFIX,ifconfig.cc
 DOMAIN-SUFFIX,ip-api.cn
 DOMAIN-SUFFIX,ip-api.com.cn
