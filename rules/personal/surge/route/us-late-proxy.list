@@ -3106,6 +3106,7 @@ DOMAIN,unleash.codeium.com
 DOMAIN,updates2.signal.org
 DOMAIN,use.fortawesome.com
 DOMAIN,userpic.redgifs.com
+DOMAIN,watch.tableplus.com
 DOMAIN,web-assets.waze.com
 DOMAIN,web-sdk.eyefitu.com
 DOMAIN,webobjects2.cdw.com
@@ -5049,7 +5050,7 @@ DOMAIN,file.chobit.cc
 DOMAIN-SUFFIX,files.1drv.com
 DOMAIN,free.hands.com
 DOMAIN-SUFFIX,freemirror.org
-DOMAIN,ftp.acc.umu.se
+DOMAIN-SUFFIX,ftp.acc.umu.se
 DOMAIN,ftp.agh.edu.pl
 DOMAIN-SUFFIX,ftp.debian.org
 DOMAIN,ftp.eutelia.it
