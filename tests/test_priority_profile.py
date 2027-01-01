@@ -245,7 +245,33 @@ class PriorityProfileTests(unittest.TestCase):
                 for path in emitted_personal
             ))
 
-        self.assertEqual(len(personal_profile.LEGACY_INPUT_PATHS), 15)
+        self.assertEqual(len(personal_profile.LEGACY_INPUT_PATHS), 17)
+
+    def test_manual_reject_drop_rules_merge_into_reject_drop_before_plain_reject_on_both_platforms(self) -> None:
+        profile = profile_value()
+        snapshot = snapshots()
+        snapshot["mihomo.reject_drop"] += b"DOMAIN-WILDCARD,f-log*.example\n"
+        snapshot["surge.reject_drop"] += b"DOMAIN-WILDCARD,f-log*.example\n"
+        snapshot["mihomo.reject_domains"] = b"+.t2.xiaohongshu.com\n"
+        snapshot["surge.reject_domains"] = b".t2.xiaohongshu.com\n"
+        legacy = legacy_inputs()
+        legacy["rules/reject-drop.list"] = b"DOMAIN,t2.xiaohongshu.com\n"
+        legacy["rules/surge/reject-drop.set"] = b"t2.xiaohongshu.com\n"
+        candidate = personal_profile.compile(
+            snapshot,
+            legacy,
+            profile,
+            root=ROOT,
+            mrs_converter=lambda text: b"MRS-fixture\n" + text,
+        )
+        for platform in ("mihomo", "surge"):
+            groups = compact_groups(candidate, platform)
+            drop_idx = next(i for i, g in enumerate(groups) if g["id"] == "reject-drop")
+            reject_idx = next(i for i, g in enumerate(groups) if g["id"] == "reject")
+            self.assertLess(drop_idx, reject_idx)
+            self.assertTrue(groups[drop_idx]["path"].endswith("/route/reject-drop.list"))
+            drop_lines = candidate.files[groups[drop_idx]["path"]].decode("utf-8").splitlines()
+            self.assertIn("DOMAIN,t2.xiaohongshu.com", drop_lines)
 
     def test_manual_jp_member_matching_sukka_canary_pattern_is_preserved_on_both_platforms(self) -> None:
         manual_domain = "this.ruleset.is.made.by.sukkaw.skk.moe"

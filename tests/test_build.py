@@ -840,6 +840,8 @@ class FetchAndUpdateTests(unittest.TestCase):
                     build.SURGE_US_RULES_PATH,
                     build.DIRECT_RULES_PATH,
                     build.SURGE_DIRECT_RULES_PATH,
+                    build.REJECT_DROP_RULES_PATH,
+                    build.SURGE_REJECT_DROP_RULES_PATH,
                     "manifest.json",
                     "upstream/provenance.json",
                     "CHECKED_AT.json",
@@ -906,6 +908,8 @@ class FetchAndUpdateTests(unittest.TestCase):
                 build.SURGE_US_RULES_PATH,
                 build.DIRECT_RULES_PATH,
                 build.SURGE_DIRECT_RULES_PATH,
+                build.REJECT_DROP_RULES_PATH,
+                build.SURGE_REJECT_DROP_RULES_PATH,
                 "upstream/provenance.json",
                 "manifest.json",
                 "CHECKED_AT.json",
@@ -929,6 +933,8 @@ class FetchAndUpdateTests(unittest.TestCase):
                 build.SURGE_US_RULES_PATH,
                 build.DIRECT_RULES_PATH,
                 build.SURGE_DIRECT_RULES_PATH,
+                build.REJECT_DROP_RULES_PATH,
+                build.SURGE_REJECT_DROP_RULES_PATH,
                 "upstream/provenance.json",
                 "manifest.json",
                 "CHECKED_AT.json",
@@ -1011,6 +1017,8 @@ class FetchAndUpdateTests(unittest.TestCase):
                 build.SURGE_US_RULES_PATH,
                 build.DIRECT_RULES_PATH,
                 build.SURGE_DIRECT_RULES_PATH,
+                build.REJECT_DROP_RULES_PATH,
+                build.SURGE_REJECT_DROP_RULES_PATH,
                 "upstream/provenance.json",
                 "manifest.json",
             ]
@@ -1101,6 +1109,8 @@ class SurgeProcessRuleTests(unittest.TestCase):
         build.SURGE_US_RULES_PATH,
         build.DIRECT_RULES_PATH,
         build.SURGE_DIRECT_RULES_PATH,
+        build.REJECT_DROP_RULES_PATH,
+        build.SURGE_REJECT_DROP_RULES_PATH,
     )
 
     def _policy_with(self, **over):
@@ -1283,6 +1293,76 @@ class USRuleTests(unittest.TestCase):
             target = root / build.SURGE_US_RULES_PATH
             target.write_bytes(target.read_bytes() + b"tampered.example\n")
             with self.assertRaisesRegex(build.BuildError, "rules/surge/us.set differs from offline replay"):
+                build.run_offline_validation(root)
+
+
+class RejectDropRuleTests(unittest.TestCase):
+    EXPECTED_DOMAINS = [
+        "t2.xiaohongshu.com",
+        "log.zijieapi.com",
+        "logservice.dbankcloud.cn",
+    ]
+
+    def test_reject_drop_rules_are_exact_and_bound_to_release_identity(self) -> None:
+        policy = policy_value()
+        result = candidate(policy=policy)
+
+        text = result.manual_files[build.REJECT_DROP_RULES_PATH].decode("utf-8")
+        rules = [line for line in text.splitlines() if line and not line.startswith("#")]
+        self.assertEqual(rules, [f"DOMAIN,{domain}" for domain in self.EXPECTED_DOMAINS])
+        surge_text = result.manual_files[build.SURGE_REJECT_DROP_RULES_PATH].decode("utf-8")
+        self.assertEqual(surge_text.splitlines(), self.EXPECTED_DOMAINS)
+        self.assertTrue(surge_text.endswith("\n"))
+
+        for path in (build.REJECT_DROP_RULES_PATH, build.SURGE_REJECT_DROP_RULES_PATH):
+            entry = result.manifest["manual_artifacts"][path]
+            self.assertEqual(entry["path"], path)
+            self.assertEqual(entry["rules"], len(self.EXPECTED_DOMAINS))
+            self.assertEqual(entry["source"], build.REJECT_DROP_RULE_SOURCE)
+            self.assertEqual(entry["review_date"], "2027-01-01")
+            self.assertEqual(entry["sha256"], build.sha256(result.manual_files[path]))
+
+        changed_policy = policy_value()
+        changed_policy["reject_drop_rules"][0]["reference"] += "; amended"
+        changed = candidate(policy=changed_policy)
+        self.assertNotEqual(result.release_id, changed.release_id)
+
+    def test_invalid_reject_drop_policy_entries_are_rejected(self) -> None:
+        mutations = (
+            lambda p: p["reject_drop_rules"].append(copy.deepcopy(p["reject_drop_rules"][0])),
+            lambda p: p["reject_drop_rules"][0].update(type="DOMAIN-KEYWORD"),
+            lambda p: p["reject_drop_rules"][0].update(type="DOMAIN-WILDCARD"),
+            lambda p: p["reject_drop_rules"][0].update(type="DOMAIN-SUFFIX", value="com"),
+            lambda p: p["reject_drop_rules"][0].update(value="T2.xiaohongshu.com"),
+            lambda p: p["reject_drop_rules"][0].pop("reference"),
+            lambda p: p["reject_drop_rules"][0].update(review_date="2027-13-40"),
+            lambda p: p.update(reject_drop_rules=[]),
+        )
+        for mutation in mutations:
+            with self.subTest(mutation=mutation):
+                policy = policy_value()
+                mutation(policy)
+                with self.assertRaises(build.BuildError):
+                    build.validate_reject_drop_rules(policy)
+
+    def test_update_writes_reject_drop_artifacts_and_offline_replay_detects_tampering(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            prepare_temp_root(root)
+            with mock.patch.object(build, "fetch_upstream", side_effect=source_runner(fixture_sources(), META_SHA_A)):
+                result = build.run_update(root, "2027-01-01T00:00:00Z")
+            self.assertEqual(result["status"], "released")
+            self.assertEqual(
+                (root / build.SURGE_REJECT_DROP_RULES_PATH).read_text(encoding="utf-8").splitlines(),
+                self.EXPECTED_DOMAINS,
+            )
+            with mock.patch.object(build, "fetch_upstream", side_effect=AssertionError("offline validation must not fetch")):
+                replay = build.run_offline_validation(root)
+            self.assertEqual(replay["offline_replay"], "passed")
+
+            target = root / build.SURGE_REJECT_DROP_RULES_PATH
+            target.write_bytes(target.read_bytes() + b"tampered.example\n")
+            with self.assertRaisesRegex(build.BuildError, "rules/surge/reject-drop.set differs from offline replay"):
                 build.run_offline_validation(root)
 
 

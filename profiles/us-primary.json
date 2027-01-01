@@ -30,7 +30,7 @@
   "stages": [
     {"id": "infra-lan", "action": "DIRECT", "dns": "system", "sources": ["mihomo.lan", "surge.lan"], "extended_matching": false, "no_resolve": false},
     {"id": "att-us", "action": "US", "dns": "foreign", "sources": ["legacy:us"], "extended_matching": false, "no_resolve": false},
-    {"id": "reject-drop", "action": "REJECT", "reject_mode": "drop", "dns": "foreign", "sources": ["mihomo.reject_drop", "surge.reject_drop"], "extended_matching": false, "no_resolve": false},
+    {"id": "reject-drop", "action": "REJECT", "reject_mode": "drop", "dns": "foreign", "sources": ["mihomo.reject_drop", "surge.reject_drop", "legacy:reject-drop"], "extended_matching": false, "no_resolve": false},
     {"id": "reject-domains", "action": "REJECT", "reject_mode": "plain", "dns": "foreign", "sources": ["mihomo.reject_domains", "surge.reject_domains"], "extended_matching": true, "no_resolve": false},
     {"id": "reject-extra", "action": "REJECT", "reject_mode": "plain", "dns": "foreign", "sources": ["mihomo.reject_extra", "surge.reject_extra"], "extended_matching": false, "no_resolve": false},
     {"id": "reject-rules", "action": "REJECT", "reject_mode": "plain", "dns": "foreign", "sources": ["mihomo.reject", "surge.reject"], "extended_matching": true, "no_resolve": false},

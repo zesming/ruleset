@@ -131,7 +131,9 @@ def _source_specs() -> dict[str, dict[str, Any]]:
 SOURCE_SPECS = _source_specs()
 LEGACY_INPUT_PATHS = (
     "rules/ai-cn.list", "rules/ai-global.list", "rules/network-test.list", "rules/us.list",
+    "rules/reject-drop.list",
     "rules/surge/ai-cn.set", "rules/surge/network-test.set", "rules/surge/us.set",
+    "rules/surge/reject-drop.set",
     "rules/surge/ai-process.list", "rules/mihomo/cn-direct-domain.mrs",
     "rules/mihomo/cn-direct-domain.txt", "rules/surge/cn-direct.set",
     "rules/mihomo/cn-direct-special.list", "rules/surge/cn-direct-special.list",
@@ -142,6 +144,7 @@ LEGACY_SOURCE_PLATFORMS = {
     "legacy:ai-global": {"mihomo", "surge"},
     "legacy:network-test": {"mihomo", "surge"},
     "legacy:us": {"mihomo", "surge"},
+    "legacy:reject-drop": {"mihomo", "surge"},
     "legacy:ai-process": {"surge"},
     "legacy:cn-direct-domain": {"mihomo", "surge"},
     "legacy:cn-direct-special": {"mihomo", "surge"},
@@ -564,6 +567,7 @@ def parse_legacy_inputs(inputs: Mapping[str, bytes]) -> dict[str, dict[str, list
         ("legacy:ai-cn", "rules/ai-cn.list", "rules/surge/ai-cn.set"),
         ("legacy:network-test", "rules/network-test.list", "rules/surge/network-test.set"),
         ("legacy:us", "rules/us.list", "rules/surge/us.set"),
+        ("legacy:reject-drop", "rules/reject-drop.list", "rules/surge/reject-drop.set"),
     ):
         m_rules = add(key, "mihomo", mihomo_list)
         s_rules = _parse_domain_text(inputs[surge_set], surge_set, "surge")
@@ -707,8 +711,9 @@ def validate_profile(profile: Mapping[str, Any]) -> dict[str, Any]:
     if len(source_refs) != len(set(source_refs)) or set(source_refs) != set(SOURCE_SPECS):
         raise ProfileError("every registered Sukka snapshot must appear exactly once in the ordered stages")
     legacy_required = {
-        "legacy:ai-cn", "legacy:ai-global", "legacy:network-test", "legacy:us", "legacy:ai-process",
-        "legacy:cn-direct-domain", "legacy:cn-direct-special", "legacy:cn-direct-process",
+        "legacy:ai-cn", "legacy:ai-global", "legacy:network-test", "legacy:us", "legacy:reject-drop",
+        "legacy:ai-process", "legacy:cn-direct-domain", "legacy:cn-direct-special",
+        "legacy:cn-direct-process",
     }
     legacy_refs = [source_id for stage in stages for source_id in stage["sources"] if source_id.startswith("legacy:")]
     if set(legacy_refs) != legacy_required or len(legacy_refs) != len(legacy_required):

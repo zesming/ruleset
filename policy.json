@@ -763,6 +763,29 @@
       "review_date": "2026-10-18"
     }
   ],
+  "reject_drop_rules": [
+    {
+      "type": "DOMAIN",
+      "value": "t2.xiaohongshu.com",
+      "reason": "Observed up to 212/s TCP retry storms on router OpenClash when rejected with immediate RST; promote this exact host to REJECT-DROP across Mihomo and Surge while retaining upstream reject coverage.",
+      "reference": "Live router OpenClash log review 2027-01-01",
+      "review_date": "2027-01-01"
+    },
+    {
+      "type": "DOMAIN",
+      "value": "log.zijieapi.com",
+      "reason": "Observed repeated TCP retry bursts (13/s) on router OpenClash when rejected with immediate RST; promote this exact host to REJECT-DROP across Mihomo and Surge while retaining upstream reject coverage.",
+      "reference": "Live router OpenClash log review 2027-01-01",
+      "review_date": "2027-01-01"
+    },
+    {
+      "type": "DOMAIN",
+      "value": "logservice.dbankcloud.cn",
+      "reason": "Observed repeated TCP retry bursts (32/s) on router OpenClash when rejected with immediate RST; promote this exact host to REJECT-DROP across Mihomo and Surge while retaining upstream reject coverage.",
+      "reference": "Live router OpenClash log review 2027-01-01",
+      "review_date": "2027-01-01"
+    }
+  ],
   "direct_rules": [
     {
       "type": "DOMAIN",
