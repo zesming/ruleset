@@ -29,3 +29,6 @@ DOMAIN-SUFFIX,f-log-assistant.grammarly.io
 DOMAIN-SUFFIX,f-log-extension.grammarly.io
 DOMAIN-SUFFIX,in.applicationinsights.azure.com
 DOMAIN-WILDCARD,f-log*.grammarly.io
+DOMAIN,t2.xiaohongshu.com
+DOMAIN,log.zijieapi.com
+DOMAIN,logservice.dbankcloud.cn

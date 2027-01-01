@@ -1,6 +1,6 @@
 {
-  "baseline_release_id": "cfb4c814208972790b7817a6e873219e913f544290aa31e6598e6708ac48bf6d",
-  "candidate_id": "6e3f272b65ea3d67ad9b2879f6ede2a205bebac109e46623b343dde1f12067b0",
+  "baseline_release_id": "2e2f23e6eace9c16ae6dc093602252b41b4c3185b1c11084c0ab972188dd6e63",
+  "candidate_id": "1ddb3d47106e71d18a39200b2070dc742550047370c697ab31f6388cf27fd6e0",
   "cn_direct": {
     "acl_review": {
       "accepted": [
@@ -280,60 +280,18 @@
           "removed_rules": []
         },
         "sukka_domestic_clash": {
-          "added": 5,
-          "added_rules": [
-            [
-              "DOMAIN",
-              "api.deepseek.com"
-            ],
-            [
-              "DOMAIN-SUFFIX",
-              "huazhu.com"
-            ],
-            [
-              "DOMAIN-SUFFIX",
-              "hworld.com"
-            ],
-            [
-              "DOMAIN-SUFFIX",
-              "hypergryph.com"
-            ],
-            [
-              "DOMAIN-SUFFIX",
-              "servicewechat.com"
-            ]
-          ],
+          "added": 0,
+          "added_rules": [],
           "after": 930,
-          "before": 925,
+          "before": 930,
           "removed": 0,
           "removed_rules": []
         },
         "sukka_domestic_surge": {
-          "added": 5,
-          "added_rules": [
-            [
-              "DOMAIN",
-              "api.deepseek.com"
-            ],
-            [
-              "DOMAIN-SUFFIX",
-              "huazhu.com"
-            ],
-            [
-              "DOMAIN-SUFFIX",
-              "hworld.com"
-            ],
-            [
-              "DOMAIN-SUFFIX",
-              "hypergryph.com"
-            ],
-            [
-              "DOMAIN-SUFFIX",
-              "servicewechat.com"
-            ]
-          ],
+          "added": 0,
+          "added_rules": [],
           "after": 933,
-          "before": 928,
+          "before": 933,
           "removed": 0,
           "removed_rules": []
         }
@@ -443039,7 +442997,7 @@
         "acl_china_domain": {
           "branch": "master",
           "commit": "a901ebd628df86146e4cea79a458b13c1c824843",
-          "fetched_at": "2026-12-31T04:34:56Z",
+          "fetched_at": "2027-01-01T03:00:56Z",
           "path": "Clash/ChinaDomain.list",
           "repository": "ACL4SSR/ACL4SSR",
           "sha256": "92f90e75ffc64dd2996552593a66e0d46a841ee0ff50c0efecbfc9d7cd6e2ed4",
@@ -443048,7 +443006,7 @@
         "china_max": {
           "branch": "master",
           "commit": "0b6897dc17e0c513d25449c935a9694818e32f0c",
-          "fetched_at": "2026-12-31T04:34:56Z",
+          "fetched_at": "2027-01-01T03:00:56Z",
           "path": "rule/Clash/ChinaMax/ChinaMax_Domain.txt",
           "repository": "blackmatrix7/ios_rule_script",
           "sha256": "14aa8915ad636bc378f23adb0490e1b9f6dbff9196bb8404e9376b2e10343774",
@@ -443056,7 +443014,7 @@
         },
         "sukka_direct_clash": {
           "artifact": "sukka_direct_clash",
-          "fetched_at": "2026-12-31T04:34:56Z",
+          "fetched_at": "2027-01-01T03:00:56Z",
           "header": {
             "content_hash": "f8tJR6nzbX7VTWdHaOmpvcoFVWKGyZkehb3ezbD96sM",
             "declared_size": "218",
@@ -443068,7 +443026,7 @@
         },
         "sukka_direct_surge": {
           "artifact": "sukka_direct_surge",
-          "fetched_at": "2026-12-31T04:34:56Z",
+          "fetched_at": "2027-01-01T03:00:56Z",
           "header": {
             "content_hash": "piYTExLdIm0MYkGC2FdC-yZATuwpC_lerQidLXpsumk",
             "declared_size": "219",
@@ -443080,7 +443038,7 @@
         },
         "sukka_domestic_clash": {
           "artifact": "sukka_domestic_clash",
-          "fetched_at": "2026-12-31T04:34:56Z",
+          "fetched_at": "2027-01-01T03:00:56Z",
           "header": {
             "content_hash": "Pr4lO2vQvsldlC7Z_asDkYMNr5jOq_5-CboQKHvKbGk",
             "declared_size": "930",
@@ -443092,7 +443050,7 @@
         },
         "sukka_domestic_surge": {
           "artifact": "sukka_domestic_surge",
-          "fetched_at": "2026-12-31T04:34:56Z",
+          "fetched_at": "2027-01-01T03:00:56Z",
           "header": {
             "content_hash": "mrJ8VT-IwMoFJ9JRab8vwSF8ATBlDBJdoFpHAYFkOqg",
             "declared_size": "933",
@@ -1784723,12 +1784681,7 @@
   "diffs": {
     "output": {
       "cn": {
-        "added": [
-          {
-            "type": "DOMAIN-SUFFIX",
-            "value": "workbuddy.ai"
-          }
-        ],
+        "added": [],
         "removed": []
       },
       "global": {
@@ -1784746,12 +1784699,7 @@
         "removed": []
       },
       "global": {
-        "added": [
-          {
-            "type": "DOMAIN-SUFFIX",
-            "value": "workbuddy.ai"
-          }
-        ],
+        "added": [],
         "removed": []
       },
       "network-test": {
@@ -1785316,6 +1785264,13 @@
       "sha256": "19218aefc6df846f09d60d1dbf77bc5524ed4f96f92143537a63cc8cf3f0ffe5",
       "source": "manual:policy.direct_rules"
     },
+    "rules/reject-drop.list": {
+      "path": "rules/reject-drop.list",
+      "review_date": "2027-01-01",
+      "rules": 3,
+      "sha256": "4f8c64468d81452cd7866133a00bf5916fb7e9923855cd61f3b70ad0d1ab554a",
+      "source": "manual:policy.reject_drop_rules"
+    },
     "rules/surge/ai-process.list": {
       "path": "rules/surge/ai-process.list",
       "review_date": "2026-09-29",
@@ -1785329,6 +1785284,13 @@
       "rules": 29,
       "sha256": "a55ba4104fc672189c9dfdbdacd19922e7791a72954a8dfd33cb2e5ae7403661",
       "source": "manual:policy.direct_rules"
+    },
+    "rules/surge/reject-drop.set": {
+      "path": "rules/surge/reject-drop.set",
+      "review_date": "2027-01-01",
+      "rules": 3,
+      "sha256": "77ac2814a69c9a0b71fc3ff4f391f72db26eb58a939fd472e9f4fdf8407dafc6",
+      "source": "manual:policy.reject_drop_rules"
     },
     "rules/surge/us.set": {
       "path": "rules/surge/us.set",
@@ -1804806,7 +1804768,7 @@
       "sha256": "657a10c7047a8cbf157c10eb65491942638b6369bc98939845667841e8844858"
     }
   },
-  "release_id": "2e2f23e6eace9c16ae6dc093602252b41b4c3185b1c11084c0ab972188dd6e63",
+  "release_id": "f84c69b2425c05d6bd3aa6bb4f7d2d6a6ae9f9e362af1b93bef69f945780c98f",
   "routing_ownership": {
     "automatic_moves": [
       {
@@ -1844278,7 +1844240,7 @@
     }
   ],
   "schema": 1,
-  "semantic_policy_sha256": "af9c80419001815c8141ad0b2d94456dcef44161fc18280783610bf5ac1f9d24",
+  "semantic_policy_sha256": "f84d980bcc8d114fe04c02ed9864d1216a7d98b2f7c6b753a32718ac22ed991b",
   "sources": {
     "cn": {
       "paths": [
@@ -1844300,5 +1844262,5 @@
       "sha256": "e0871d5a1fb7c8ec0f1b0fbaeabe790e8ef7f73acff87f05b26851fc7681eca2"
     }
   },
-  "tool_sha256": "8c6cc2568f8b53d96092620c473322be072ad0d6d040542ed2608c2b83c4e1e5"
+  "tool_sha256": "b47f2a0c236a673c0a8782896b10f016ad82c308916c283327ceba42dda6c279"
 }
